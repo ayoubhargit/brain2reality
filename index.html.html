@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brain2Reality | Automation & Robotics</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #111827;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #3b82f6;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+.hero {
+    height: 90vh;
+    background: url("images/hero.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.65);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+section {
+    padding: 80px 60px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 30px;
+    color: #3b82f6;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #3b82f6;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+.whatsapp-btn {
+    background-color: #25D366;
+    color: white;
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe5d;
+}
+header img.logo {
+    height: 80px;   /* Small and professional */
+    width: auto;    /* Keep aspect ratio */
+    vertical-align: middle;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#">
+        <img src="images/logo.png" alt="Brain2Reality Logo" class="logo">
+    </a>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Engineering Intelligence. Delivering Reality.</h2>
+        <p>Automation • Robotics • Smart Manufacturing Solutions</p>
+        <a href="#contact" class="btn">Request Consultation</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Brain2Reality</h2>
+    <p>
+        Brain2Reality delivers intelligent industrial automation solutions,
+        integrating PLC systems, robotics, smart manufacturing, and data-driven technologies.
+        We transform complex engineering challenges into reliable, scalable, and future-ready systems.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        
+        <div class="card">
+            <img src="images/automation.jpg" alt="Industrial Automation">
+            <div class="card-content">
+                <h3>Industrial Automation</h3>
+                <p>PLC programming, machine retrofit, electrical cabinet modernization.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/robotics.jpg" alt="Robotics Integration">
+            <div class="card-content">
+                <h3>Robotics Integration</h3>
+                <p>We design automated handling systems based on servomotors and motion. </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/smart.jpg" alt="Smart Manufacturing">
+            <div class="card-content">
+                <h3>Smart Manufacturing</h3>
+                <p>Production tracking, real-time data logging, Industry 4.0 systems.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/vision.jpg" alt="Vision Systems">
+            <div class="card-content">
+                <h3>Vision Systems</h3>
+                <p>We design solutions dedicated for Defect detection, automated inspection, quality control solutions.</p>
+               </div>
+        </div>
+        
+        <div class="card">
+            <img src="images/spareparts1.jpg" alt="Automation Spare parts">
+            <div class="card-content">
+                <h3>Automation Spare parts</h3>
+                <p>All necessary Automation parts as, PLCs, HMIs, Modules, Drivers, Vision sensors, proximity sensors, Alternative Spare parts... are availible in our stock. </p>
+            </div>
+        </div>
+
+	<div class="card">
+            <img src="images/traceability.png" alt="Traceability Machine">
+            <div class="card-content">
+                <h3>Machine Traceability</h3>
+                <p>Real-time tracking of every product using Zebra printers, barcodes, QR codes, and automated labeling with date, reference, and serial number...</p>
+            </div>
+        </div>
+
+
+
+    </div>
+</section>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@brain2reality.com</p>
+    <p>Location: Morocco, Tangier Free Zone | Available Internationally</p>
+    
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/+212650720875?text=Hello%20Brain2Reality!" 
+       target="_blank" 
+       class="btn whatsapp-btn">Message on WhatsApp</a>
+</section>
+
+<footer>
+    © 2026 Brain2Reality. All rights reserved.
+</footer>
+
+</body>
+</html>
